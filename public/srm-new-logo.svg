@@ -1,0 +1,27 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A1F1A" />
+      <stop offset="100%" stop-color="#1E0E0A" />
+    </linearGradient>
+    <linearGradient id="highlightGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8D88C" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="url(#bgGradient)" />
+  <path d="M65 70C65 60 74 52 84 52H172C182 52 191 60 191 70V126C191 136 182 144 172 144H84C74 144 65 136 65 126V70Z" fill="#100906" opacity="0.5" />
+  <path d="M68 120C68 111 76 104 85 104H171C179 104 187 111 187 120V136C187 144 179 152 171 152H85C76 152 68 144 68 136V120Z" fill="#FED7AA" />
+  <path d="M74 98C74 89 81 82 90 82H166C175 82 182 89 182 98V126C182 135 175 142 166 142H90C81 142 74 135 74 126V98Z" fill="#7C2D12" />
+  <path d="M103 75C107 70 117 62 128 62C145 62 156 74 156 90C156 105 144 117 128 117C113 117 103 104 103 90C103 85 105 80 108 76" fill="url(#highlightGradient)" />
+  <path d="M104 87C104 76 113 66 128 66C144 66 153 77 153 90C153 104 143 116 128 116C115 116 104 101 104 87Z" fill="#F8D88C" />
+  <path d="M78 166C94 142 116 132 144 132C174 132 197 151 206 176" stroke="#F8D88C" stroke-width="12" stroke-linecap="round" />
+  <path d="M94 68C106 60 122 60 134 68C146 76 153 88 153 102C153 125 134 146 128 150C122 146 105 134 99 128C93 121 87 109 87 96C87 84 88 74 94 68Z" fill="white" opacity="0.85" />
+  <path d="M90 78C102 68 124 64 142 80C154 91 156 116 145 125C137 130 117 128 108 123C101 118 92 104 90 78Z" fill="#4A2C2A" />
+  <path d="M84 158C98 151 118 148 138 152C154 155 170 164 180 178" stroke="#F6AD55" stroke-width="10" stroke-linecap="round" />
+  <text x="128" y="196" text-anchor="middle" font-family="'Arial', sans-serif" font-size="36" font-weight="700" fill="#F8D88C">SRM</text>
+  <path d="M88 210L112 210" stroke="#F8D88C" stroke-width="8" stroke-linecap="round" />
+  <path d="M84 216C95 220 111 221 124 216" stroke="#F8D88C" stroke-width="6" stroke-linecap="round" />
+  <text x="128" y="234" text-anchor="middle" font-family="'Arial', sans-serif" font-size="18" fill="#F8D88C">Sweets</text>
+  <text x="128" y="252" text-anchor="middle" font-family="'Arial', sans-serif" font-size="18" fill="#F8D88C">Cakes</text>
+</svg>

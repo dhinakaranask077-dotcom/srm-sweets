@@ -1,0 +1,6 @@
+{
+  "name": "SRM Sweets and Cakes",
+  "description": "A premium and delicious sweets and cakes ordering application with live cart updates, checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
